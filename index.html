@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f5f7" />
+    <link rel="icon" href="./images/mark.svg" />
+    <title>LIU DESIGN</title>
+    <script type="module" crossorigin src="./assets/main-CuGSOVma.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/asset-CiuA1u8u.js">
+    <link rel="modulepreload" crossorigin href="./assets/geometry-DcOUJdHB.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-BHNIZpPa.js">
+    <link rel="modulepreload" crossorigin href="./assets/motion-AqcikRin.js">
+    <link rel="modulepreload" crossorigin href="./assets/picking-DQMRPX4R.js">
+    <link rel="modulepreload" crossorigin href="./assets/explosion-CJQwh9IX.js">
+    <link rel="modulepreload" crossorigin href="./assets/monitor-Uz2VO4LY.js">
+    <link rel="stylesheet" crossorigin href="./assets/explosion-CRxRABUW.css">
+    <link rel="stylesheet" crossorigin href="./assets/monitor-BeunDoNQ.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-CX8ZDeoE.css">
+  </head>
+  <body>
+    <div id="track"></div>
+    <main>
+      <canvas id="canvas" aria-label="三维产品展示"></canvas>
+      <div id="area" aria-label="拖动旋转，滚轮或双指缩放，双击复位"></div>
+      <header>
+        <button class="brand" id="brand"></button>
+        <nav></nav>
+        <button id="mode" class="pill"></button><button id="menu" aria-label="章节导航"></button>
+      </header>
+      <div id="pages"></div>
+      <div id="dots"></div>
+      <aside id="card" class="glass" hidden></aside>
+      <div id="sliders" class="glass" hidden></div>
+      <div id="clips" class="glass" hidden></div>
+      <div id="toast" role="status" hidden></div>
+      <div id="counter">
+        <b>01</b>
+        <div><i></i></div>
+        05
+      </div>
+      <button id="next"></button>
+      <div id="tools" class="glass"></div>
+    </main>
+    <div id="loader">
+      <div>
+        <span id="loaderBrand"></span>
+        <h1></h1>
+        <progress value="0" max="100"></progress>
+        <div><span>Loading 3D Experience</span><output>0%</output></div>
+        <button hidden class="primary" onclick="location.reload()">重新加载</button>
+      </div>
+    </div>
+  </body>
+</html>
