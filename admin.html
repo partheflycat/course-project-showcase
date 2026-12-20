@@ -6,24 +6,41 @@
     <meta name="robots" content="noindex,nofollow" />
     <title>产品编辑器 · LIU DESIGN</title>
     <link rel="icon" href="./images/mark.svg" />
-    <script type="module" crossorigin src="./assets/admin-CK2qlfIk.js"></script>
+    <script type="module" crossorigin src="./assets/admin-DIOVWWd1.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/asset-CiuA1u8u.js">
-    <link rel="modulepreload" crossorigin href="./assets/geometry-DcOUJdHB.js">
-    <link rel="modulepreload" crossorigin href="./assets/three-BHNIZpPa.js">
+    <link rel="modulepreload" crossorigin href="./assets/geometry-jalUIqVa.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-CS3rmwbp.js">
     <link rel="modulepreload" crossorigin href="./assets/motion-AqcikRin.js">
-    <link rel="modulepreload" crossorigin href="./assets/picking-DQMRPX4R.js">
-    <link rel="modulepreload" crossorigin href="./assets/explosion-CJQwh9IX.js">
+    <link rel="modulepreload" crossorigin href="./assets/picking-CO-xZpL5.js">
+    <link rel="modulepreload" crossorigin href="./assets/explosion-6Q2Yy9pf.js">
+    <link rel="modulepreload" crossorigin href="./assets/github-BX34l7ts.js">
     <link rel="stylesheet" crossorigin href="./assets/explosion-CRxRABUW.css">
     <link rel="stylesheet" crossorigin href="./assets/admin-ra_mvQmK.css">
   </head>
   <body>
     <form id="login" hidden>
       <strong class="logo">LIU DESIGN</strong>
-      <h1>管理产品库</h1>
-      <p id="reason"></p>
-      <label>用户名或邮箱<input id="account" required autocomplete="username" /></label>
-      <label>密码<input id="password" type="password" required autocomplete="current-password" /></label>
-      <button class="primary">登录</button><a href="./">返回作品集</a>
+      <h1>管理 GitHub 作品集</h1>
+      <p>partheflycat / course-project-showcase<br />发布分支 · main</p>
+      <label
+        >GitHub 细粒度令牌<input
+          id="access"
+          required
+          type="password"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="github_pat_…"
+      /></label>
+      <p>仅授权此仓库的 Contents 读写权限。令牌只在本页内存中使用，刷新后需重新输入。请勿输入账号密码。</p>
+      <p id="reason" role="status"></p>
+      <button class="primary">连接 GitHub</button>
+      <a
+        href="https://github.com/settings/personal-access-tokens/new"
+        target="_blank"
+        rel="noopener noreferrer"
+        >创建细粒度令牌 ↗</a
+      >
+      <a href="./">返回作品集</a>
     </form>
     <div id="app" hidden>
       <header>
