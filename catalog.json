@@ -1,1 +1,226 @@
-null
+{
+  "products": [
+    {
+      "id": "fawn",
+      "builtin": true,
+      "name": "Fawn",
+      "title": "鹿芽可视冲牙器",
+      "category": "Personal Care",
+      "year": "2026",
+      "intro": "以小鹿为灵感，将可视冲洗与一体式收纳融入圆润的机身，让日常口腔护理更有趣。",
+      "chapters": [
+        [
+          "产品概览",
+          "Overview",
+          "Product overview"
+        ],
+        [
+          "设计细节",
+          "Details",
+          "Design details",
+          "从鹿角到喷头",
+          "焦糖色鹿角环抱顶键。透明弧形喷杆将镜头引向末端，三支备用喷嘴并排收纳。"
+        ],
+        [
+          "结构展示",
+          "Structure",
+          "Structure",
+          "层层拆解",
+          "沿装配方向展开面盖、显示模组、手柄与底盘，观察水路、线圈和电路板的位置关系。"
+        ],
+        [
+          "材质配色",
+          "CMF",
+          "Color · Material · Finish",
+          "色彩材料与工艺"
+        ],
+        [
+          "产品信息",
+          "Information",
+          "Product information",
+          "产品信息"
+        ]
+      ],
+      "facts": [
+        [
+          "设计",
+          "LIU DESIGN"
+        ],
+        [
+          "产品类别",
+          "个人护理 · 冲牙器"
+        ],
+        [
+          "设计年份",
+          "2026"
+        ],
+        [
+          "设计范围",
+          "产品造型 / 结构 / CMF"
+        ],
+        [
+          "主要材质",
+          "ABS · 透明树脂 · 金属"
+        ]
+      ],
+      "finish": "ABS 外壳 · 柔光表面",
+      "views": [
+        [
+          31,
+          16,
+          1,
+          0.665,
+          0.46
+        ],
+        [
+          -33,
+          27,
+          0.88,
+          0.342,
+          0.51
+        ],
+        [
+          41,
+          21,
+          1.73,
+          0.665,
+          0.5
+        ],
+        [
+          -28,
+          15,
+          1,
+          0.345,
+          0.49
+        ],
+        [
+          12,
+          12,
+          1,
+          0.665,
+          0.49
+        ]
+      ],
+      "shell": [
+        "DX | vanilla"
+      ],
+      "colors": [
+        [
+          "原始配色",
+          null
+        ],
+        [
+          "陶瓷白",
+          "#fafafa"
+        ],
+        [
+          "曜石黑",
+          "#202124"
+        ],
+        [
+          "金属银",
+          "#bfc4cc",
+          0.78,
+          0.28
+        ],
+        [
+          "深空灰",
+          "#59606a"
+        ],
+        [
+          "科技蓝",
+          "#2460de"
+        ]
+      ],
+      "hotspots": [
+        {
+          "name": "可视喷杆",
+          "part": "• Gold_Ferrule",
+          "point": [
+            -18,
+            198,
+            -19.45
+          ],
+          "camera": [
+            48,
+            19,
+            0.38
+          ],
+          "text": "弧形喷杆将镜头与出水口集中到末端，减少前端的视觉遮挡。",
+          "structure": "金属套环连接成像筒，镜片由独立压圈固定。",
+          "image": ""
+        },
+        {
+          "name": "鹿角造型",
+          "part": "• Right_Antler",
+          "point": [
+            46,
+            132,
+            26.71
+          ],
+          "camera": [
+            22,
+            21,
+            0.51
+          ],
+          "text": "柔和的分叉轮廓为机身赋予小鹿的形象，也标记了顶键的位置。",
+          "structure": "左右独立成型，底部通过定位销与上壳连接。",
+          "image": ""
+        },
+        {
+          "name": "一体式显示窗",
+          "part": "• Sleep_Glass",
+          "point": [
+            0,
+            79,
+            54
+          ],
+          "camera": [
+            0,
+            11,
+            0.65
+          ],
+          "text": "微倾的深色显示窗朝向使用者，沿圆角过渡到浅色外壳。",
+          "structure": "外层盖板、OLED 承座与背部层板依次叠合。",
+          "image": ""
+        },
+        {
+          "name": "喷嘴收纳",
+          "part": "• Brush_Wand",
+          "point": [
+            41,
+            155,
+            -23.77
+          ],
+          "camera": [
+            25,
+            32,
+            0.5
+          ],
+          "text": "三支替换喷嘴竖向排布，刷头与冲洗头分开收纳。",
+          "structure": "独立插槽与定位环围绕喷嘴根部排列。",
+          "image": ""
+        }
+      ],
+      "asset": "./models/product.glb",
+      "cover": "./images/fawn.webp",
+      "hidden": false,
+      "edits": [],
+      "directions": []
+    }
+  ],
+  "brand": {
+    "name": "LIU DESIGN",
+    "mode": "both",
+    "logo": "",
+    "darkLogo": "",
+    "font": "",
+    "fontLabel": "",
+    "family": "inter",
+    "size": 21,
+    "weight": 790,
+    "spacing": -0.055,
+    "logoHeight": 29,
+    "gap": 12
+  }
+}
